@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+*.keras
+*.zip
+# Los conjuntos de datos no se versionan
+imagenes/
+fitzpatrick17k/
+datos_externos/
+paquete_colab/
+.ipynb_checkpoints/

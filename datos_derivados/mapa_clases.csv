@@ -1,0 +1,48 @@
+label,subcarpeta_url,clase_estudio,accion,nota
+porphyria,porphyria-cutanea-tarda,PCT,incluir,
+porphyria,pseudoporphyria,pseudoporfiria,incluir,
+porphyria,pseudoporphyria-uraemica,pseudoporfiria,incluir,pseudoporfiria por insuficiencia renal
+porphyria,ATLAS_SIN_SUBTIPO,PCT,revisar,Atlas Dermatologico no indica el subtipo de porfiria
+epidermolysis bullosa,epidermolysis_bullosa,epidermolisis_ampollosa,incluir,
+epidermolysis bullosa,epidermolysis_bullosa_simplex,epidermolisis_ampollosa,incluir,
+epidermolysis bullosa,epidermolysis_bullosa_simplex_of_weber_cockayne_type,epidermolisis_ampollosa,incluir,
+epidermolysis bullosa,junctional-epidermolysis-bullosa,epidermolisis_ampollosa,incluir,
+epidermolysis bullosa,recessive-dystrophic-epidermolysis-bullosa,epidermolisis_ampollosa,incluir,
+epidermolysis bullosa,epidermolysis_bullosa_simplex_dowling_Meara_type,epidermolisis_ampollosa,incluir,
+acquired autoimmune bullous diseaseherpes gestationis,herpes_gestationis,penfigoide_gestacional,incluir,herpes gestationis es el nombre antiguo del penfigoide gestacional
+acquired autoimmune bullous diseaseherpes gestationis,pemphigoid-gestationis,penfigoide_gestacional,incluir,
+acquired autoimmune bullous diseaseherpes gestationis,ATLAS_SIN_SUBTIPO,penfigoide_gestacional,incluir_si_limpia,
+photodermatoses,phytophotodermatitis,fotodermatosis,incluir,
+photodermatoses,polymorphic_light_eruption,fotodermatosis,incluir,
+photodermatoses,phototoxic-eruption,fotodermatosis,incluir,
+photodermatoses,photosensitivity,fotodermatosis,incluir,
+photodermatoses,actinic_prurigo,fotodermatosis,incluir,
+photodermatoses,photoallergiccontact-dermatitis,fotodermatosis,incluir,
+photodermatoses,juvenile-springe-ruption,fotodermatosis,incluir,
+photodermatoses,drug_eruption_photosensitivity,fotodermatosis,incluir,
+photodermatoses,photodermatitis,fotodermatosis,incluir,
+photodermatoses,ATLAS_SIN_SUBTIPO,fotodermatosis,incluir_si_limpia,
+photodermatoses,polymorphic-eruption-of-pregnancy,,excluir,erupcion del embarazo; no es fotodermatosis
+photodermatoses,vancomycin_eruption,,excluir,reaccion a farmaco no fotoinducida
+photodermatoses,kwashiorkor-dermatitis,,excluir,dermatitis nutricional
+photodermatoses,protein-contactd-dermatitis-from-wheat-in-a-pizza-baker,,excluir,dermatitis de contacto por proteinas
+photodermatoses,polycyclic-lesion,,excluir,sin diagnostico
+photodermatoses,Phlebothrombosis,,excluir,trombosis venosa
+drug eruption,photo-drug-eruption,fotodermatosis,incluir,erupcion fotoinducida por farmacos
+lichen planus,lichen_planus,liquen_plano,incluir,
+lichen planus,lichen_planus_actinic,liquen_plano,incluir,variante actinica (fotoexpuesta)
+lichen planus,lichen_planus_follicularis,liquen_plano,incluir,
+lichen planus,eruptive_lichen_planus,liquen_plano,incluir,
+lichen planus,lichen_ruber,liquen_plano,incluir,lichen ruber planus = liquen plano
+lichen planus,atrophic_lichen_planus,liquen_plano,incluir,
+lichen planus,bullous_lichen_planus,liquen_plano,incluir,
+lichen planus,oropharyngeal_lichen_planus,liquen_plano,incluir,
+lichen planus,ATLAS_SIN_SUBTIPO,liquen_plano,incluir_si_limpia,
+lichen planus,bullous_disease_of_dialysis,pseudoporfiria,revisar,la dermatosis ampollosa de la dialisis es una pseudoporfiria; esta mal guardada como liquen plano
+lichen planus,dermatitis_artefacta,,excluir,dermatitis autoprovocada
+lichen planus,trauma,,excluir,trauma
+lichen planus,dermatitis_solaris,,excluir,quemadura solar
+lichen planus,nevus-verrucosus,,excluir,nevo verrugoso
+lichen planus,thrush,,excluir,candidiasis
+lichen planus,borderline_personality_disorder,,excluir,lesiones autoprovocadas
+lichen planus,dermatite_peri_orale,,excluir,dermatitis perioral

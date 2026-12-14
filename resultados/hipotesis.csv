@@ -1,0 +1,3 @@
+n,a_ambos,b_solo_propuesto,c_solo_referencia,d_ninguno,exactitud_referencia,exactitud_propuesto,dif_exactitud,ic95_inf,ic95_sup,chi2,p_chi2,p_exacto,apoya_H1,decision,hipotesis,clase,n_imagenes,n_grupos,n_clase,f1_referencia,f1_propuesto,dif_f1,margen,apoya_H2
+841.0,457.0,128.0,71.0,185.0,0.6278240190249703,0.6956004756242569,0.06777645659928656,0.03522056450150364,0.10033234869706949,15.758793969849247,7.195268734440113e-05,6.469436637411362e-05,True,apoyada,H1,,,,,,,,,
+,,,,,,,,0.06680376602931509,0.2427432550828263,,,,,apoyada,H2,PCT_pseudoporfiria,841.0,681.0,109.0,0.4824561403508772,0.6363636363636364,0.15390749601275916,0.05,True
